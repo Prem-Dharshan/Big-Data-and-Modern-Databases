@@ -9,6 +9,7 @@ The COMPANY schema (EMPLOYEE, DEPARTMENT, DEPT_LOCATIONS, PROJECT, WORKS_ON, DEP
 - [`PS01.sql`](PS01.sql): gathers table, schema and database statistics with `DBMS_STATS`.
 - [`explain_plan.sql`](explain_plan.sql): `EXPLAIN PLAN` and `DBMS_XPLAN.DISPLAY` for a filtered select and two `GROUP BY` joins (average salary per department, total hours per project).
 - [`WS02_dataset.txt`](WS02_dataset.txt): the sample data as given with the exercise.
+- [`sql_conn.json`](sql_conn.json): the SQL Developer connection used in the lab (host, port, service name and user; no password saved). The server and account are no longer in use.
 
 ## Run
 

@@ -9,6 +9,11 @@ Work with NoSQL and relational databases: MongoDB queries from Python (PyMongo),
 | [`WS01_PyMongo/`](WS01_PyMongo/) | MongoDB library database: setup scripts and six PyMongo queries, with the worksheet |
 | [`WS02_Oracle/`](WS02_Oracle/) | Oracle COMPANY schema: tables, data, `DBMS_STATS` and `EXPLAIN PLAN` scripts |
 | [`Credit-Card-Fraud/`](Credit-Card-Fraud/) | Fraud-detection notebook (dataset not included) |
+| [`MongoDB_Atlas/`](MongoDB_Atlas/) | The `.env` for a MongoDB Atlas test cluster (user, password, connection string) |
+
+## Credentials
+
+[`MongoDB_Atlas/.env`](MongoDB_Atlas/.env) and [`WS02_Oracle/sql_conn.json`](WS02_Oracle/sql_conn.json) hold connection details from the time of this work. They are outdated: the Atlas cluster and the lab Oracle account are no longer in use, so these values will not connect. They are kept as a record; use your own server for the scripts here.
 
 Each folder has its own `README.md` with the tasks, files and how to run them. Nothing was run for this repository (no MongoDB or Oracle server on this machine).
 
