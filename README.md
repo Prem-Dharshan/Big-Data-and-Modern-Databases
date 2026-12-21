@@ -9,6 +9,7 @@ Work with NoSQL and relational databases: MongoDB queries from Python (PyMongo),
 | [`WS01_PyMongo/`](WS01_PyMongo/) | MongoDB library database: setup scripts and six PyMongo queries, with the worksheet |
 | [`WS02_Oracle/`](WS02_Oracle/) | Oracle COMPANY schema: tables, data, `DBMS_STATS` and `EXPLAIN PLAN` scripts |
 | [`Credit-Card-Fraud/`](Credit-Card-Fraud/) | Fraud-detection notebook (dataset not included) |
+| [`MongoDB_Auth_NextJS/`](MongoDB_Auth_NextJS/) | Next.js app with email/password sign-up and login, users stored in MongoDB through Mongoose |
 | [`MongoDB_Atlas/`](MongoDB_Atlas/) | The `.env` for a MongoDB Atlas test cluster (user, password, connection string) |
 
 ## Credentials
