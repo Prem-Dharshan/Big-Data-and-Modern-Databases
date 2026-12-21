@@ -10,8 +10,9 @@ A Next.js 14 (App Router) app with email/password sign-up and login. Users are s
 - [`lib/auth.ts`](lib/auth.ts): NextAuth options; checks the email and password against the database
 - [`app/api/auth/[...nextauth]/route.ts`](<app/api/auth/[...nextauth]/route.ts>): the NextAuth route
 - [`app/register/page.tsx`](app/register/page.tsx), [`app/login/page.tsx`](app/login/page.tsx), [`app/page.tsx`](app/page.tsx), [`app/provider.tsx`](app/provider.tsx): the pages and the session provider
+- [`.env.example`](.env.example): the environment variables the app needs, without values
 - `package.json`, `package-lock.json`, `tsconfig.json`, `tailwind.config.ts`, `postcss.config.mjs`, `next.config.mjs`, `.eslintrc.json`: project configuration
 
 ## Run
 
-Create `.env.local` with `MONGODB_URI=<your MongoDB connection string>` and `NEXTAUTH_SECRET=<random string>` (for example from `npx auth secret`). Then `npm install` and `npm run dev`, and open http://localhost:3000. The original `.env` files are not included. Not run here.
+Copy [`.env.example`](.env.example) to `.env.local` and set `MONGODB_URI` (your MongoDB connection string) and `AUTH_SECRET` (from `npx auth secret`). Then `npm install` and `npm run dev`, and open http://localhost:3000. The original `.env` and `.env.local` are not included; `.env.example` lists the same variables without their values. Not run here.
