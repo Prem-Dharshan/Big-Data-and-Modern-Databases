@@ -17,7 +17,7 @@ Tasks 7 onwards on the worksheet have no answer here.
 
 ## Setup
 
-- [`init/pymongo_get_database.py`](init/pymongo_get_database.py): connects using `DATABASE_URL` from a `.env` file (not included).
+- [`init/pymongo_get_database.py`](init/pymongo_get_database.py): connects using `DATABASE_URL` from a `.env` file (copy [`.env.example`](.env.example)).
 - [`init/insert_publisher.py`](init/insert_publisher.py), [`init/insert_books.py`](init/insert_books.py): load sample documents.
 - [`init/select_all_books.py`](init/select_all_books.py), [`init/Query01.py`](init/Query01.py): a first query and an `$inc` update.
 
